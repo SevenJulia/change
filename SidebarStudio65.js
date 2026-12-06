@@ -12604,8 +12604,8 @@ html body .options-content {
     { id: 'floor-jump', tabId: 'mod_jump', label: 'Jump', zhLabel: '楼层跳转', desc: '自动展开历史消息并精准定位跳转到指定楼层', file: 'floor-jump.js' },
     { id: 'bookmarks', tabId: 'mod_marks', label: 'Marks', zhLabel: '句楼收藏', desc: '按角色分组收藏精彩句子与楼层，一键直达原文', file: 'bookmarks.js' },
     { id: 'memo', tabId: 'mod_memo', label: 'Memo', zhLabel: '小剧场备忘', desc: '随手记录剧情想法与小剧场文本，支持自定义分组、按角色筛选与一键复制', file: 'memo.js' }, 
-    {id: 'usb-media-swapper',tabId: 'mod_usb_media_swapper',label: '图源替换',zhLabel: 'CSS图源替换',desc: '批量识别并替换主题 CSS 中的图片与 SVG 链接，支持本地上传压缩与预设管理',file: 'usb-media-swapper.js'},
-    {id: 'theme-bg-binder',tabId: 'mod_theme_bg_binder',label: '背景',zhLabel: '主题背景绑定',desc: '为不同酒馆美化主题绑定专属背景图或设置全局默认兜底背景，支持酒馆内置图库与本地上传',file: 'theme-bg-binder.js'},
+    { id: 'usb-media-swapper', tabId: 'mod_usb_media_swapper', label: '图源替换', zhLabel: 'CSS图源替换', desc: '批量识别并替换主题 CSS 中的图片与 SVG 链接，支持本地上传压缩与预设管理', file: 'usb-media-swapper.js'},
+    { id: 'theme-bg-binder', tabId: 'mod_theme_bg_binder', label: '背景', zhLabel: '主题背景绑定', desc: '为不同酒馆美化主题绑定专属背景图或设置全局默认兜底背景，支持酒馆内置图库与本地上传', file: 'theme-bg-binder.js'},
   ];
   const EXT_MOD_REGISTRY = new Map();
   const EXT_MOD_INSTANCES = new Map();
