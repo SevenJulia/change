@@ -4,7 +4,7 @@
   const VERSION = 'v65';
   const HELP_SEEN_VER_KEY = 'usb_help_seen_version_v1';
   const CLOUD_OWNER = 'SevenJulia';
-  const CLOUD_REPO = 'Sidebar-Studio';
+  const CLOUD_REPO = 'change';
   const CLOUD_BRANCH = 'main';
   const CLOUD_CACHE_KEY = 'sidebar_studio_cloud_latest_v1';
   const CLOUD_PINNED_KEY = 'sidebar_studio_cloud_pinned_file_v1';
